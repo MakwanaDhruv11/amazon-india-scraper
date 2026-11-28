@@ -1,0 +1,6 @@
+_pycache__/
+*.pyc
+.env
+debug_html/
+*.html
+*.log
